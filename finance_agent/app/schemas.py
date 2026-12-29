@@ -1,18 +1,62 @@
-from pydantic import BaseModel
+"""HTTP request and response schemas."""
+
+from typing import Annotated
+
+from pydantic import BaseModel, Field
+
+from finance_agent.types import (
+    DocId,
+    NonEmptyStr,
+    PageNumber,
+    RequestStatus,
+    ThreadId,
+    UserId,
+)
+
+
+class SourceItem(BaseModel):
+    """Cited filing page returned with an assistant answer."""
+
+    doc_id: DocId
+    title: NonEmptyStr
+    period: str = ""
+    page: PageNumber
+    url: str
 
 
 class ChatRequest(BaseModel):
-    """Входное сообщение пользователя и идентификатор диалога."""
+    """User message and dialogue identifier."""
 
-    # TODO: Определите поля запроса и правила их валидации.
+    message: Annotated[str, Field(min_length=1, max_length=8000)]
+    thread_id: ThreadId
+    user_id: UserId = "default"
 
 
 class ChatResponse(BaseModel):
-    """Ответ ассистента, состояние запроса и ссылки на использованные источники."""
+    """Assistant answer, status and supporting sources."""
 
-    # TODO: Определите поля ответа и отдельную схему источника с документом,
-    # номером страницы и ссылкой на PDF. Для стриминга продумайте также
-    # контракты SSE-событий с частями ответа и источниками.
+    thread_id: ThreadId
+    answer: str
+    status: RequestStatus
+    sources: list[SourceItem] = Field(default_factory=list)
+    error: str | None = None
 
 
-# TODO: При необходимости добавьте схемы запросов и ответов для других эндпоинтов API.
+class DocumentItem(BaseModel):
+    """Catalog entry exposed by GET /documents."""
+
+    doc_id: DocId
+    title: NonEmptyStr
+    fiscal_year: Annotated[int, Field(ge=2000, le=2100)]
+    quarter: Annotated[int, Field(ge=1, le=4)]
+    page_count: PageNumber
+    period: str
+    url: str
+
+
+class HealthResponse(BaseModel):
+    """Service readiness payload."""
+
+    status: str
+    documents: Annotated[int, Field(ge=0)]
+    chunks: Annotated[int, Field(ge=0)]
