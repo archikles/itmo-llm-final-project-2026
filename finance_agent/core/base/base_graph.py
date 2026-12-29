@@ -1,8 +1,11 @@
+"""Shared interface for conversational LangGraph agents."""
+
 from abc import ABC, abstractmethod
+from typing import Any
 
 
 class BaseGraph(ABC):
-    """Общий интерфейс для разговорных графов LangGraph."""
+    """Common interface for conversational LangGraph agents."""
 
     def __init__(self, llm, checkpointer):
         self.llm = llm
@@ -11,34 +14,41 @@ class BaseGraph(ABC):
 
     @abstractmethod
     def build_graph(self):
-        """Создать и вернуть скомпилированный граф LangGraph."""
+        """Create and return a compiled LangGraph graph."""
         raise NotImplementedError
 
-    def invoke(self, message: str, thread_id: str) -> dict:
-        """Выполнить один ход диалога и вернуть итоговое состояние графа.
+    def invoke(
+        self,
+        message: str,
+        thread_id: str,
+        user_id: str = "default",
+    ) -> dict[str, Any]:
+        """Run one dialogue turn and return the final graph state."""
+        raise NotImplementedError
 
-        Продумайте, как извлечь финальный ответ, выбранные источники и результаты
-        инструментов для API и evaluation.
-        """
+    async def ainvoke(
+        self,
+        message: str,
+        thread_id: str,
+        user_id: str = "default",
+    ) -> dict[str, Any]:
+        """Asynchronously run one dialogue turn."""
         raise NotImplementedError
 
     def stream_events(self, message: str, thread_id: str):
-        """Выполнить один ход диалога в потоковом режиме.
-
-        Продумайте обработку обновлений графа и чанков сообщений LLM, а также
-        формат событий для интерфейса.
-        """
+        """Run one dialogue turn in streaming mode."""
         raise NotImplementedError
 
     @staticmethod
-    def create_config(thread_id: str):
-        """Сформировать конфигурацию для сохранения состояния диалога."""
-        return {"configurable": {"thread_id": thread_id}}
+    def create_config(thread_id: str, user_id: str = "default"):
+        """Build a LangGraph config that isolates dialogue state."""
+        namespaced = f"{user_id}:{thread_id}"
+        return {"configurable": {"thread_id": namespaced}}
 
-    def get_state(self, thread_id: str):
-        """Получить текущее состояние графа для указанного диалога."""
-        raise NotImplementedError
+    def get_state(self, thread_id: str, user_id: str = "default"):
+        """Return the current graph state for a dialogue."""
+        return self.graph.get_state(self.create_config(thread_id, user_id))
 
     def draw_graph(self):
-        """Визуализировать структуру скомпилированного графа."""
-        raise NotImplementedError
+        """Visualize the compiled graph structure."""
+        return self.graph.get_graph().draw_mermaid()
