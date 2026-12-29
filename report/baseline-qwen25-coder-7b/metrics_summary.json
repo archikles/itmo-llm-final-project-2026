@@ -1,0 +1,330 @@
+{
+  "retrieval": {
+    "overall": {
+      "hit_rate@5": 0.6333333333333333,
+      "recall@5": 0.625,
+      "full_evidence_coverage@5": 0.6166666666666667,
+      "hit_rate@10": 0.7166666666666667,
+      "recall@10": 0.7027777777777777,
+      "full_evidence_coverage@10": 0.6833333333333333
+    },
+    "by_category": {
+      "text_retrieval": {
+        "hit_rate@5": 0.8,
+        "recall@5": 0.8,
+        "full_evidence_coverage@5": 0.8,
+        "hit_rate@10": 0.88,
+        "recall@10": 0.88,
+        "full_evidence_coverage@10": 0.88
+      },
+      "table_retrieval": {
+        "hit_rate@5": 0.8,
+        "recall@5": 0.8,
+        "full_evidence_coverage@5": 0.8,
+        "hit_rate@10": 0.8,
+        "recall@10": 0.8,
+        "full_evidence_coverage@10": 0.8
+      },
+      "numerical_reasoning": {
+        "hit_rate@5": 0.3,
+        "recall@5": 0.3,
+        "full_evidence_coverage@5": 0.3,
+        "hit_rate@10": 0.4,
+        "recall@10": 0.4,
+        "full_evidence_coverage@10": 0.4
+      },
+      "multi_document": {
+        "hit_rate@5": 0.3,
+        "recall@5": 0.25,
+        "full_evidence_coverage@5": 0.2,
+        "hit_rate@10": 0.5,
+        "recall@10": 0.4166666666666667,
+        "full_evidence_coverage@10": 0.3
+      }
+    },
+    "n": 60
+  },
+  "e2e": {
+    "n": 63,
+    "answer_accuracy": 0.4603174603174603,
+    "by_category": {
+      "multi_document": 0.1,
+      "numerical_reasoning": 0.0,
+      "out_of_scope": 1.0,
+      "table_retrieval": 0.3333333333333333,
+      "text_retrieval": 0.8
+    },
+    "avg_end_to_end_latency_s": 14.13416507936508,
+    "avg_llm_latency_s": 14.01341111111111,
+    "avg_retrieval_latency_s": 0.1272380952380952,
+    "avg_input_tokens": 4249.190476190476,
+    "avg_output_tokens": 311.0952380952381,
+    "avg_total_tokens": 4560.285714285715,
+    "avg_source_coverage": 0.5083333333333333,
+    "avg_context_precision": 0.20634920634920634,
+    "avg_faithfulness_overlap": 0.3324998702000041,
+    "avg_tool_calls": {
+      "list_documents": 0.7142857142857143,
+      "search": 0.7777777777777778,
+      "calculate": 0.31746031746031744,
+      "read_pages": 0.2222222222222222
+    }
+  },
+  "retrieval_comparison": {
+    "dense": {
+      "overall": {
+        "hit_rate@5": 0.5166666666666667,
+        "recall@5": 0.5111111111111112,
+        "full_evidence_coverage@5": 0.5,
+        "hit_rate@10": 0.6166666666666667,
+        "recall@10": 0.6027777777777777,
+        "full_evidence_coverage@10": 0.5833333333333334
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.56,
+          "recall@5": 0.56,
+          "full_evidence_coverage@5": 0.56,
+          "hit_rate@10": 0.64,
+          "recall@10": 0.64,
+          "full_evidence_coverage@10": 0.64
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.7333333333333333,
+          "recall@5": 0.7333333333333333,
+          "full_evidence_coverage@5": 0.7333333333333333,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.3,
+          "full_evidence_coverage@5": 0.3,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.26666666666666666,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.5,
+          "recall@10": 0.4166666666666667,
+          "full_evidence_coverage@10": 0.3
+        }
+      },
+      "n": 60
+    },
+    "hybrid": {
+      "overall": {
+        "hit_rate@5": 0.5666666666666667,
+        "recall@5": 0.5666666666666667,
+        "full_evidence_coverage@5": 0.5666666666666667,
+        "hit_rate@10": 0.7166666666666667,
+        "recall@10": 0.6972222222222223,
+        "full_evidence_coverage@10": 0.6833333333333333
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.72,
+          "recall@5": 0.72,
+          "full_evidence_coverage@5": 0.72,
+          "hit_rate@10": 0.92,
+          "recall@10": 0.92,
+          "full_evidence_coverage@10": 0.92
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.2,
+          "recall@5": 0.2,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.2,
+          "recall@5": 0.2,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.2833333333333333,
+          "full_evidence_coverage@10": 0.2
+        }
+      },
+      "n": 60
+    },
+    "hybrid_rerank": {
+      "overall": {
+        "hit_rate@5": 0.6333333333333333,
+        "recall@5": 0.625,
+        "full_evidence_coverage@5": 0.6166666666666667,
+        "hit_rate@10": 0.7166666666666667,
+        "recall@10": 0.7027777777777777,
+        "full_evidence_coverage@10": 0.6833333333333333
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.88,
+          "recall@10": 0.88,
+          "full_evidence_coverage@10": 0.88
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.3,
+          "full_evidence_coverage@5": 0.3,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.25,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.5,
+          "recall@10": 0.4166666666666667,
+          "full_evidence_coverage@10": 0.3
+        }
+      },
+      "n": 60
+    }
+  },
+  "full_document_sample": [
+    {
+      "id": "Q01",
+      "thread_id": "f9e65a7e-2a56-4ef1-992e-feb7be9e5b70",
+      "doc_ids": [
+        "ULTA_2023_Q3",
+        "ULTA_2023_Q1"
+      ],
+      "answer": "Information is insufficient.",
+      "latency_s": 22.431020541999942,
+      "context_chars": 226383,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 56595,
+      "usage": {
+        "input_tokens": 13801,
+        "output_tokens": 5,
+        "total_tokens": 13806,
+        "input_token_details": {
+          "cache_read": 5
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "thread_id": "20ca9988-2c41-4b59-b22d-0b3a0d157195",
+      "doc_ids": [
+        "ULTA_2024_Q2",
+        "ULTA_2023_Q3"
+      ],
+      "answer": "Based on the information provided in the filing, Ulta Beauty recognizes revenue from e-commerce merchandise sales when the transaction is completed and the customer has received the product. The filing does not provide specific details on the exact timing of revenue recognition for e-commerce sales, but it generally follows the principle of recognizing revenue when the performance obligation is satisfied, which in this case would be when the customer receives the merchandise.",
+      "latency_s": 24.49283304200003,
+      "context_chars": 198574,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 49643,
+      "usage": {
+        "input_tokens": 13221,
+        "output_tokens": 81,
+        "total_tokens": 13302,
+        "input_token_details": {
+          "cache_read": 48
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "thread_id": "5d066711-2c21-4dc0-9a62-a28523be537f",
+      "doc_ids": [
+        "ULTA_2023_Q3",
+        "ULTA_2024_Q1"
+      ],
+      "answer": "Information is insufficient.",
+      "latency_s": 0.5315509160000147,
+      "context_chars": 189354,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 47338,
+      "usage": {
+        "input_tokens": 13796,
+        "output_tokens": 5,
+        "total_tokens": 13801,
+        "input_token_details": {
+          "cache_read": 13777
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "thread_id": "78dea293-3b2e-45dd-a7ca-f49b0af7d07c",
+      "doc_ids": [
+        "ULTA_2024_Q1",
+        "ULTA_2023_Q1"
+      ],
+      "answer": "Based on the information provided in the filing, there is no specific reason given for the decrease in net cash provided by operating activities from Q1 2022 to Q1 2023. The filing does not provide comparative data for operating activities between these two periods.",
+      "latency_s": 21.393531208000013,
+      "context_chars": 217021,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 54255,
+      "usage": {
+        "input_tokens": 12127,
+        "output_tokens": 58,
+        "total_tokens": 12185,
+        "input_token_details": {
+          "cache_read": 48
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "thread_id": "4762c60b-d35c-4f43-8be0-bd4a9b4bf4d8",
+      "doc_ids": [
+        "ULTA_2023_Q1",
+        "ULTA_2023_Q2"
+      ],
+      "answer": "According to Ulta Beauty's filing, the company's business is subject to seasonal fluctuation, with significant portions of net sales and net income being realized during the fourth quarter of the fiscal year due to the holiday selling season.",
+      "latency_s": 21.225997958000107,
+      "context_chars": 222234,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 55558,
+      "usage": {
+        "input_tokens": 12306,
+        "output_tokens": 46,
+        "total_tokens": 12352,
+        "input_token_details": {
+          "cache_read": 53
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    }
+  ],
+  "judge_model": "qwen2.5-coder-7b",
+  "llm_model": "qwen2.5-coder-7b",
+  "llm_context_tokens": 16384
+}

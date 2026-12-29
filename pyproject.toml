@@ -5,11 +5,36 @@ description = "Financial Research Agent — LLM Engineering assignment"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "aiosqlite",
     "fastapi",
+    "fastembed",
+    "httpx",
+    "jinja2",
     "langchain-core",
+    "langchain-openai",
     "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "pdfplumber",
     "pydantic",
-    "uvicorn",
+    "pydantic-settings",
+    "pymupdf",
+    "python-dotenv",
+    "rank-bm25",
+    "tenacity",
+    "uvicorn[standard]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+observability = [
+    "langfuse",
 ]
 
 [build-system]
@@ -18,3 +43,15 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 include = ["finance_agent*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP"]

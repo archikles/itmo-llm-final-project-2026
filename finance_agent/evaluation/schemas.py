@@ -24,7 +24,11 @@ class EvaluationCase(BaseModel):
     question: str
     answer: str
     category: Literal[
-        "text_retrieval", "table_retrieval", "numerical_reasoning", "multi_document", "out_of_scope"
+        "text_retrieval",
+        "table_retrieval",
+        "numerical_reasoning",
+        "multi_document",
+        "out_of_scope",
     ]
     source: str
     evidence: list[Evidence]
@@ -47,6 +51,7 @@ class EvaluationOutput(BaseModel):
     retrieved_chunks: list[dict] = Field(default_factory=list)
     sources: list[dict] = Field(default_factory=list)
     tool_calls: list[dict] = Field(default_factory=list)
+    metrics: dict = Field(default_factory=dict)
     error: str | None = None
 
 
