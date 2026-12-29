@@ -1,0 +1,322 @@
+{
+  "retrieval": {
+    "overall": {
+      "hit_rate@5": 0.6333333333333333,
+      "recall@5": 0.625,
+      "full_evidence_coverage@5": 0.6166666666666667,
+      "hit_rate@10": 0.7166666666666667,
+      "recall@10": 0.7027777777777777,
+      "full_evidence_coverage@10": 0.6833333333333333
+    },
+    "by_category": {
+      "text_retrieval": {
+        "hit_rate@5": 0.8,
+        "recall@5": 0.8,
+        "full_evidence_coverage@5": 0.8,
+        "hit_rate@10": 0.88,
+        "recall@10": 0.88,
+        "full_evidence_coverage@10": 0.88
+      },
+      "table_retrieval": {
+        "hit_rate@5": 0.8,
+        "recall@5": 0.8,
+        "full_evidence_coverage@5": 0.8,
+        "hit_rate@10": 0.8,
+        "recall@10": 0.8,
+        "full_evidence_coverage@10": 0.8
+      },
+      "numerical_reasoning": {
+        "hit_rate@5": 0.3,
+        "recall@5": 0.3,
+        "full_evidence_coverage@5": 0.3,
+        "hit_rate@10": 0.4,
+        "recall@10": 0.4,
+        "full_evidence_coverage@10": 0.4
+      },
+      "multi_document": {
+        "hit_rate@5": 0.3,
+        "recall@5": 0.25,
+        "full_evidence_coverage@5": 0.2,
+        "hit_rate@10": 0.5,
+        "recall@10": 0.4166666666666667,
+        "full_evidence_coverage@10": 0.3
+      }
+    },
+    "n": 60
+  },
+  "e2e": {
+    "n": 63,
+    "answer_accuracy": 0.15873015873015872,
+    "by_category": {
+      "text_retrieval": 0.2,
+      "table_retrieval": 0.06666666666666667,
+      "numerical_reasoning": 0.1,
+      "multi_document": 0.0,
+      "out_of_scope": 1.0
+    },
+    "avg_end_to_end_latency_s": 10.928453968253969,
+    "avg_total_tokens": 3402.4603174603176,
+    "avg_source_coverage": 0.33055555555555555,
+    "avg_tool_calls": {
+      "list_documents": 1.0,
+      "search": 1.0,
+      "read_pages": 1.25
+    }
+  },
+  "retrieval_comparison": {
+    "dense": {
+      "overall": {
+        "hit_rate@5": 0.5166666666666667,
+        "recall@5": 0.5111111111111112,
+        "full_evidence_coverage@5": 0.5,
+        "hit_rate@10": 0.6166666666666667,
+        "recall@10": 0.6027777777777777,
+        "full_evidence_coverage@10": 0.5833333333333334
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.56,
+          "recall@5": 0.56,
+          "full_evidence_coverage@5": 0.56,
+          "hit_rate@10": 0.64,
+          "recall@10": 0.64,
+          "full_evidence_coverage@10": 0.64
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.7333333333333333,
+          "recall@5": 0.7333333333333333,
+          "full_evidence_coverage@5": 0.7333333333333333,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.3,
+          "full_evidence_coverage@5": 0.3,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.26666666666666666,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.5,
+          "recall@10": 0.4166666666666667,
+          "full_evidence_coverage@10": 0.3
+        }
+      },
+      "n": 60
+    },
+    "hybrid": {
+      "overall": {
+        "hit_rate@5": 0.5666666666666667,
+        "recall@5": 0.5666666666666667,
+        "full_evidence_coverage@5": 0.5666666666666667,
+        "hit_rate@10": 0.7166666666666667,
+        "recall@10": 0.6972222222222223,
+        "full_evidence_coverage@10": 0.6833333333333333
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.72,
+          "recall@5": 0.72,
+          "full_evidence_coverage@5": 0.72,
+          "hit_rate@10": 0.92,
+          "recall@10": 0.92,
+          "full_evidence_coverage@10": 0.92
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.2,
+          "recall@5": 0.2,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.2,
+          "recall@5": 0.2,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.2833333333333333,
+          "full_evidence_coverage@10": 0.2
+        }
+      },
+      "n": 60
+    },
+    "hybrid_rerank": {
+      "overall": {
+        "hit_rate@5": 0.6333333333333333,
+        "recall@5": 0.625,
+        "full_evidence_coverage@5": 0.6166666666666667,
+        "hit_rate@10": 0.7166666666666667,
+        "recall@10": 0.7027777777777777,
+        "full_evidence_coverage@10": 0.6833333333333333
+      },
+      "by_category": {
+        "text_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.88,
+          "recall@10": 0.88,
+          "full_evidence_coverage@10": 0.88
+        },
+        "table_retrieval": {
+          "hit_rate@5": 0.8,
+          "recall@5": 0.8,
+          "full_evidence_coverage@5": 0.8,
+          "hit_rate@10": 0.8,
+          "recall@10": 0.8,
+          "full_evidence_coverage@10": 0.8
+        },
+        "numerical_reasoning": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.3,
+          "full_evidence_coverage@5": 0.3,
+          "hit_rate@10": 0.4,
+          "recall@10": 0.4,
+          "full_evidence_coverage@10": 0.4
+        },
+        "multi_document": {
+          "hit_rate@5": 0.3,
+          "recall@5": 0.25,
+          "full_evidence_coverage@5": 0.2,
+          "hit_rate@10": 0.5,
+          "recall@10": 0.4166666666666667,
+          "full_evidence_coverage@10": 0.3
+        }
+      },
+      "n": 60
+    }
+  },
+  "full_document_sample": [
+    {
+      "id": "Q01",
+      "thread_id": "d70e084d-1fac-4b2b-b3e9-e4da37437e22",
+      "doc_ids": [
+        "ULTA_2023_Q3",
+        "ULTA_2023_Q1"
+      ],
+      "answer": "The information provided in the Ulta Beauty \u2014 Q3 2023 Form 10-Q does not specifically address the factors that contributed to the decrease in gross profit margin in Q1 2023. The document provides financial data for Q3 2023 (13 weeks ended October 28, 2023) and the corresponding periods in 2022, but it does not include detailed analysis or commentary on the gross profit margin for Q1 2023. Therefore, the information is insufficient to answer the question.",
+      "latency_s": 55.78774604099999,
+      "context_chars": 226383,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 56595,
+      "usage": {
+        "input_tokens": 13805,
+        "output_tokens": 120,
+        "total_tokens": 13925,
+        "input_token_details": {
+          "cache_read": 5
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "thread_id": "c86d5d33-ce34-40f7-84b8-8c58721b2aa4",
+      "doc_ids": [
+        "ULTA_2024_Q2",
+        "ULTA_2023_Q3"
+      ],
+      "answer": "The information provided in the documents does not specify the exact timing of revenue recognition for e-commerce merchandise sales. However, based on general accounting principles and the context provided, revenue from e-commerce merchandise sales is likely recognized when the merchandise is delivered to the customer, which aligns with the general revenue recognition principle under ASC 606. For specific details, the documents do not contain the answer.",
+      "latency_s": 49.006744625000465,
+      "context_chars": 198574,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 49643,
+      "usage": {
+        "input_tokens": 13225,
+        "output_tokens": 80,
+        "total_tokens": 13305,
+        "input_token_details": {
+          "cache_read": 48
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "thread_id": "80c583c7-88d8-4e2f-ac91-a14f59662e91",
+      "doc_ids": [
+        "ULTA_2023_Q3",
+        "ULTA_2024_Q1"
+      ],
+      "answer": "The information provided in the documents does not specify when a newly opened store becomes eligible for inclusion in comparable sales. Therefore, the answer is insufficient based on the given filings.",
+      "latency_s": 47.280481416999464,
+      "context_chars": 189354,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 47338,
+      "usage": {
+        "input_tokens": 13800,
+        "output_tokens": 35,
+        "total_tokens": 13835,
+        "input_token_details": {
+          "cache_read": 48
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "thread_id": "4f0571c5-73b2-46e2-ac2f-9c7c98380d9f",
+      "doc_ids": [
+        "ULTA_2024_Q1",
+        "ULTA_2023_Q1"
+      ],
+      "answer": "The information provided does not include data for Q1 2022, so it is not possible to compare the net cash provided by operating activities in Q1 2023 to Q1 2022. The document only provides data for the 13 weeks ended May 4, 2024, and April 29, 2023.",
+      "latency_s": 43.75727016699966,
+      "context_chars": 217021,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 54255,
+      "usage": {
+        "input_tokens": 12131,
+        "output_tokens": 82,
+        "total_tokens": 12213,
+        "input_token_details": {
+          "cache_read": 48
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "thread_id": "5652a04c-2361-4a67-8284-0b6b3bb9c5a5",
+      "doc_ids": [
+        "ULTA_2023_Q1",
+        "ULTA_2023_Q2"
+      ],
+      "answer": "Ulta Beauty's sales and profits are typically higher in the fourth fiscal quarter due to seasonal fluctuations in the business, with significant portions of net sales and net income being realized during the holiday selling season (Note 1, Page 7).",
+      "latency_s": 42.170015333000265,
+      "context_chars": 222234,
+      "prompt_chars": 36199,
+      "approx_context_tokens": 55558,
+      "usage": {
+        "input_tokens": 12310,
+        "output_tokens": 49,
+        "total_tokens": 12359,
+        "input_token_details": {
+          "cache_read": 53
+        },
+        "output_token_details": {}
+      },
+      "error": null
+    }
+  ],
+  "judge_model": "qwen3-14b",
+  "llm_model": "qwen3-14b"
+}

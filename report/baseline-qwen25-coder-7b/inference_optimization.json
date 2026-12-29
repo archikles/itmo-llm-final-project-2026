@@ -1,0 +1,78 @@
+[
+  {
+    "config": "baseline",
+    "id": "Q02",
+    "answer": "Ulta Beauty recognizes revenue from e-commerce merchandise sales when the merchandise is shipped to the customer. This follows the revenue recognition principle, which states that revenue should be recognized when it is earned, which in thi",
+    "end_to_end_latency_s": 3.8187792910000553,
+    "llm_latency_s": 3.8121706250001353,
+    "llm_calls": 1,
+    "total_tokens": 985,
+    "tool_calls": {}
+  },
+  {
+    "config": "baseline",
+    "id": "Q06",
+    "answer": "According to the 10-Q filing for Q1 2023, Ulta Beauty's diluted earnings per share was $6.88.\n\nSources:\n- Ulta Beauty \u2014 Q1 2023 Form 10-Q, page 12, chunk 3",
+    "end_to_end_latency_s": 11.056428666999864,
+    "llm_latency_s": 10.730199458999778,
+    "llm_calls": 3,
+    "total_tokens": 6389,
+    "tool_calls": {
+      "list_documents": 1,
+      "search": 1
+    }
+  },
+  {
+    "config": "baseline",
+    "id": "Q42",
+    "answer": "According to the 13-week ended August 3, 2024, the percentage of net sales from fragrance was 11%.\n\nSources:\n- Ulta Beauty \u2014 Q2 2024 Form 10-Q, page 10, chunk 3",
+    "end_to_end_latency_s": 27.597840124999948,
+    "llm_latency_s": 27.340661625999928,
+    "llm_calls": 2,
+    "total_tokens": 9561,
+    "tool_calls": {
+      "list_documents": 1,
+      "read_pages": 1,
+      "calculate": 1,
+      "search": 2
+    }
+  },
+  {
+    "config": "compact",
+    "id": "Q02",
+    "answer": "Ulta Beauty recognizes revenue from e-commerce merchandise sales when the merchandise is shipped to the customer. This follows the revenue recognition principle, which states that revenue should be recognized when it is earned, which in thi",
+    "end_to_end_latency_s": 2.6930715000000873,
+    "llm_latency_s": 2.688332124999988,
+    "llm_calls": 1,
+    "total_tokens": 985,
+    "tool_calls": {}
+  },
+  {
+    "config": "compact",
+    "id": "Q06",
+    "answer": "According to the 10-Q filing for Q1 2023, Ulta Beauty's diluted earnings per share was $6.88.\n\nSources:\n- Ulta Beauty \u2014 Q1 2023 Form 10-Q, page 12, chunk 3",
+    "end_to_end_latency_s": 9.986096749999888,
+    "llm_latency_s": 9.741829916999905,
+    "llm_calls": 3,
+    "total_tokens": 5394,
+    "tool_calls": {
+      "list_documents": 1,
+      "search": 1
+    }
+  },
+  {
+    "config": "compact",
+    "id": "Q42",
+    "answer": "According to the 13-week ended August 3, 2024, table in Ulta Beauty's Q2 2024 Form 10-Q, the percentage of net sales from fragrance was 11%.\n\nSources:\n- Ulta Beauty \u2014 Q2 2024 Form 10-Q, 13 Weeks Ended August 3, 2024, page 10",
+    "end_to_end_latency_s": 26.064903416000107,
+    "llm_latency_s": 25.793399832999967,
+    "llm_calls": 2,
+    "total_tokens": 7905,
+    "tool_calls": {
+      "list_documents": 1,
+      "read_pages": 1,
+      "calculate": 1,
+      "search": 2
+    }
+  }
+]
