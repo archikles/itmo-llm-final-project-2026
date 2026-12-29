@@ -6,3 +6,6 @@ venv
 **/__pycache__
 .pytest_cache
 .ruff_cache
+data/index
+data/checkpoints.sqlite
+data/checkpoints.sqlite-*
